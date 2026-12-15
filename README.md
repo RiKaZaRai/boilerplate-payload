@@ -50,7 +50,7 @@ pnpm dev
 
 ## Project Structure
 
-See [CLAUDE.md](./CLAUDE.md) for full architecture documentation.
+See [AGENTS.md](./AGENTS.md) for full architecture documentation.
 
 ## License
 
